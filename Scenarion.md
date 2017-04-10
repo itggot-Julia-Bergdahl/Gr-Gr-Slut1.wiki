@@ -1,6 +1,5 @@
 # Scenarion
 
-## Alma Sydkulle
 
 ### Scenario 1
 
